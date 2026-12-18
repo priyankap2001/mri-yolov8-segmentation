@@ -1,0 +1,8 @@
+path: C:\Users\priya\PycharmProjects\mri_yolo_seg\MRI
+train: images/train
+val: images/val
+nc: 3
+names:
+- glioma
+- meningioma
+- pituitary

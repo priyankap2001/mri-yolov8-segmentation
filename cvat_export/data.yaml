@@ -1,0 +1,6 @@
+names:
+  0: glioma
+  1: meningioma
+  2: pituitary
+path: .
+train: train.txt
